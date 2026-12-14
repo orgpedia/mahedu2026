@@ -11,7 +11,7 @@ Over 229 files (written by `docflow export`).
 | text | `core:text_broken_reph` | warning | 2 | 0.9% | 2 |
 | text | `core:text_by_ocr` | info | 2 | 0.9% | 2 |
 | text | `core:text_left` | info | 2 | 0.9% | 2 |
-| text_check | `core:text_suspect` | info | 41 | 17.9% | 58 |
+| text_check | `core:text_suspect` | info | 41 | 17.9% | 45 |
 | text_check | `core:text_suspect` | warning | 1 | 0.4% | 1 |
 | table_check | `core:table_total` | warning | 9 | 3.9% | 104 |
 | table_check | `core:table_column_empty` | info | 18 | 7.9% | 75 |
