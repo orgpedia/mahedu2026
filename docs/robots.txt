@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahedu2026.orgpedia.in/sitemap.xml
